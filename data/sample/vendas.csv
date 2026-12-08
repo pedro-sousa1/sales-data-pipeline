@@ -1,0 +1,6 @@
+id_venda,data_venda,produto,quantidade,valor_unitario
+1,2026-12-01,Notebook,2,3500.00
+2,2026-12-01,Monitor,3,850.00
+3,2026-12-02,Teclado,5,120.00
+4,2026-12-02,Mouse,4,80.00
+5,2026-12-03,Notebook,1,3500.00
