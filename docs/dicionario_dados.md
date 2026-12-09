@@ -4,7 +4,7 @@
 
 Arquivo: `data/sample/vendas.csv`
 
-Base de dados fictícia destinada ao desenvolvimento e aos testes do pipeline de vendas.
+Base de dados fictícia destinada à validação da qualidade dos dados de vendas.
 
 ## Estrutura dos dados
 
