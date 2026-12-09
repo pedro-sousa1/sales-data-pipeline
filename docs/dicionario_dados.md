@@ -4,7 +4,7 @@
 
 Arquivo: `data/sample/vendas.csv`
 
-Base de dados fictícia destinada à análise e ao processamento de dados de vendas.
+Base de dados fictícia destinada à análise, ao processamento e à validação da qualidade dos dados de vendas.
 
 ## Estrutura dos dados
 
