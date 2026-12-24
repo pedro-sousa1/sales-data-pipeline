@@ -52,19 +52,6 @@ from public.vendas
 group by id_vendedores 
 order by faturamento_total desc;
 
-
-
-select a.id_vendedores,
-       c.nome,
-       count(*) as qtd_total_vendas,
-       sum(a.valor_pago) as faturamento_total,
-       avg(a.valor_pago) as ticket_medio_vendas
-from public.vendas a 
-left join public.vendedores c
-    on a.id_vendedores = c.id_vendedores
-group by a.id_vendedores, c.nome
-order by faturamento_total desc;
-
 -- Exercício 04
 -- Enunciado: A diretoria comercial da NovaDrive
 -- deseja identificar as concessionárias que
